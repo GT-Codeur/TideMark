@@ -1,1 +1,4 @@
-pytest
+boto3==1.44.21
+botocore==1.44.21
+cfn-lint==1.62.0
+pytest==9.2.0
