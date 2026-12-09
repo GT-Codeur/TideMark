@@ -1,0 +1,5 @@
+{
+ "e000001": {"sentiment": "negative", "signals": ["outage_report"], "source": "app_review"},
+ "e000003": {"sentiment": "positive", "signals": [], "source": "ticket"},
+ "e000005": {"sentiment": "neutral", "signals": ["billing_dispute"], "source": "survey"}
+}

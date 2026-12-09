@@ -1,0 +1,8 @@
+{
+ "events": {
+  "e000001": {"text_clean": "internet keeps dropping every evening call me on [PHONE]", "sentiment": "negative", "topic": 0, "signals": ["outage_report"], "language": "en"},
+  "e000003": {"text_clean": "billing charged twice in february refund received thank you", "sentiment": "neutral", "topic": 1, "signals": ["billing_dispute"], "language": "en"},
+  "e000005": {"text_clean": "ok service", "sentiment": "neutral", "topic": 2, "signals": [], "language": "en"}
+ },
+ "quality": {"received": 6, "valid": 6, "rejected": 0, "duplicates": 1, "late": 1, "edited": 1, "erased": 1}
+}

@@ -1,0 +1,7 @@
+{
+ "alerts": [
+  {"kind": "topic_shift", "dimension": "plan:fibre100", "detected_at": "2026-03-10T14:00:00Z", "value": 0.31, "threshold": 0.2, "evidence": {"top_terms": ["price", "increase"], "share_before": 0.10, "share_after": 0.35}},
+  {"kind": "topic_shift", "dimension": "plan:fibre100", "detected_at": "2026-03-10T16:00:00Z", "value": 0.33, "threshold": 0.2, "evidence": {}},
+  {"kind": "quality", "detected_at": "2026-03-15T03:00:00Z", "value": 0.4, "threshold": 0.3, "evidence": {"duplicate_share": 0.4}}
+ ]
+}

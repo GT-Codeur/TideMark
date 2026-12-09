@@ -1,0 +1,4 @@
+[
+ {"id": "d1", "kind": "topic_shift", "dimension": "plan:fibre100", "start": "2026-03-10T00:00:00Z", "end": "2026-03-12T00:00:00Z", "description": "price change moves the share of billing messages"},
+ {"id": "d2", "kind": "volume", "dimension": "region:north", "start": "2026-03-18T06:00:00Z", "end": "2026-03-18T20:00:00Z", "description": "outage doubles events per hour"}
+]

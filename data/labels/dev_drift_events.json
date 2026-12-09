@@ -1,0 +1,17 @@
+[
+ {
+  "id": "d1",
+  "kind": "new_vocabulary",
+  "start": "2026-03-13T08:00:00Z",
+  "end": "2026-03-15T08:00:00Z",
+  "description": "New product names (SkyMesh, FibreFlex) start to appear in the text."
+ },
+ {
+  "id": "d2",
+  "kind": "sentiment_shift",
+  "dimension": "source:app_review",
+  "start": "2026-03-21T00:00:00Z",
+  "end": "2026-03-23T12:00:00Z",
+  "description": "An app update makes the app-store reviews far more negative."
+ }
+]

@@ -1,0 +1,4729 @@
+{
+ "e000002": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e000009": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000021": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "escalation"
+  ],
+  "source": "ticket"
+ },
+ "e000025": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000030": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "app_review"
+ },
+ "e000031": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e000032": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e000044": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000067": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e000069": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e000077": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000086": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000090": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e000093": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000099": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000109": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e000120": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e000122": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e000127": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e000128": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation",
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e000131": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e000132": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e000138": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "app_review"
+ },
+ "e000155": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e000156": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e000164": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "ticket"
+ },
+ "e000172": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000175": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000186": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000187": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e000196": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000200": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "chat"
+ },
+ "e000202": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000209": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e000210": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000217": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e000218": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e000219": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e000229": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e000231": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation",
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e000232": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e000234": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000245": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000252": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e000257": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000283": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e000284": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e000295": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e000296": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e000297": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e000300": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000333": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e000337": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e000342": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000357": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e000373": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000388": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e000410": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "app_review"
+ },
+ "e000413": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e000416": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e000423": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e000428": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e000444": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "app_review"
+ },
+ "e000447": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e000449": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e000452": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "escalation"
+  ],
+  "source": "app_review"
+ },
+ "e000456": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000462": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e000473": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000480": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "social"
+ },
+ "e000481": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000484": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000488": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000490": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e000528": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk",
+   "escalation"
+  ],
+  "source": "chat"
+ },
+ "e000536": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e000542": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000543": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "survey"
+ },
+ "e000547": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e000553": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e000572": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000573": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "app_review"
+ },
+ "e000575": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e000580": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e000583": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000589": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e000590": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e000591": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e000599": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000605": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000612": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e000622": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e000624": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000625": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000626": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e000635": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000639": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e000641": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e000655": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "chat"
+ },
+ "e000657": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000661": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "ticket"
+ },
+ "e000667": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e000671": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e000674": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e000675": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000682": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000684": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000687": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000689": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000695": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e000699": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e000708": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "chat"
+ },
+ "e000709": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e000711": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e000719": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e000726": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000731": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "ticket"
+ },
+ "e000732": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "social"
+ },
+ "e000745": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000749": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000750": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "survey"
+ },
+ "e000755": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e000761": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000767": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e000772": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "escalation"
+  ],
+  "source": "social"
+ },
+ "e000782": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000789": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e000801": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e000817": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "social"
+ },
+ "e000818": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation",
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e000837": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000849": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e000853": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e000857": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "survey"
+ },
+ "e000871": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e000884": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000893": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e000904": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000908": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000911": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "ticket"
+ },
+ "e000933": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000934": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e000949": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000953": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "survey"
+ },
+ "e000955": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "ticket"
+ },
+ "e000962": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "survey"
+ },
+ "e000967": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000972": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000981": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e000984": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e000986": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e000988": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e000989": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e000998": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e001006": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e001010": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e001011": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001014": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e001036": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e001041": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e001043": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e001044": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001045": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e001046": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e001054": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e001055": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e001059": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e001061": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e001075": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001078": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e001080": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001082": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001095": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "app_review"
+ },
+ "e001102": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e001111": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e001112": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001117": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e001128": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e001131": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e001145": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001150": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001151": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e001155": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "ticket"
+ },
+ "e001161": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "survey"
+ },
+ "e001162": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e001164": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "survey"
+ },
+ "e001175": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e001185": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001188": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "ticket"
+ },
+ "e001193": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001194": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001207": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001226": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e001231": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001239": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "ticket"
+ },
+ "e001245": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e001249": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "escalation"
+  ],
+  "source": "survey"
+ },
+ "e001254": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e001265": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e001270": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "ticket"
+ },
+ "e001275": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "survey"
+ },
+ "e001281": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e001293": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001296": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e001301": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001308": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001313": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001317": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e001321": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e001323": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e001325": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "survey"
+ },
+ "e001327": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e001328": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e001337": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e001344": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e001349": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "app_review"
+ },
+ "e001351": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "survey"
+ },
+ "e001363": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e001375": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e001382": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e001388": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e001389": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e001400": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e001417": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e001422": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e001426": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e001434": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001440": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "app_review"
+ },
+ "e001444": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e001453": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "chat"
+ },
+ "e001455": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001460": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001471": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e001472": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e001481": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e001483": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001486": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e001489": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e001497": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e001503": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e001523": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e001544": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "ticket"
+ },
+ "e001556": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e001572": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001575": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e001576": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e001583": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001594": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001601": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001611": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e001617": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "social"
+ },
+ "e001622": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "social"
+ },
+ "e001631": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e001632": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "survey"
+ },
+ "e001635": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e001639": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation",
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e001643": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e001647": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e001663": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e001668": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001681": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e001683": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001696": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e001701": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001709": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001714": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001716": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e001725": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e001739": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e001743": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e001745": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "survey"
+ },
+ "e001765": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e001771": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e001776": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e001778": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "survey"
+ },
+ "e001787": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001797": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e001801": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001804": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "escalation",
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e001814": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001815": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e001819": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e001821": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001823": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e001869": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "survey"
+ },
+ "e001876": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e001877": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e001880": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e001881": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "chat"
+ },
+ "e001900": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001907": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e001941": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e001943": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001945": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001969": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e001970": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e001972": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001976": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001982": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e001993": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e001997": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e002018": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e002019": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e002031": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e002071": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e002075": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "survey"
+ },
+ "e002096": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e002100": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e002127": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e002184": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "chat"
+ },
+ "e002195": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e002198": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e002207": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e002277": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e002305": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e002311": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "chat"
+ },
+ "e002315": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e002328": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e002364": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e002374": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e002378": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e002400": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "survey"
+ },
+ "e002404": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e002417": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e002435": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e002458": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e002462": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e002464": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e002466": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "chat"
+ },
+ "e002469": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "survey"
+ },
+ "e002478": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e002480": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e002484": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e002493": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e002517": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e002521": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e002525": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e002531": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e002551": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e002557": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e002560": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e002580": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e002584": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "social"
+ },
+ "e002591": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e002597": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "app_review"
+ },
+ "e002634": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e002643": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e002644": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "ticket"
+ },
+ "e002645": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e002662": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e002664": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e002672": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e002684": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e002739": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e002745": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e002765": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e002780": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e002794": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e002835": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e002860": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e002870": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e002889": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e002890": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "ticket"
+ },
+ "e002913": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "escalation"
+  ],
+  "source": "survey"
+ },
+ "e002931": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e002938": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e002955": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e002984": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e002988": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e002992": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e003001": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003002": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e003010": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e003015": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e003019": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003059": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e003066": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e003067": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003082": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e003096": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003106": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003125": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e003177": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e003185": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e003187": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "chat"
+ },
+ "e003224": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e003226": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e003230": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e003235": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003236": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e003250": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation",
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e003259": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e003286": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e003302": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e003322": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e003333": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003342": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e003377": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e003381": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e003386": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003395": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "chat"
+ },
+ "e003415": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e003419": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e003437": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003441": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e003453": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e003465": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003467": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e003479": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e003489": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e003493": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "ticket"
+ },
+ "e003496": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e003524": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e003533": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e003535": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e003538": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e003545": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e003563": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e003567": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003577": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e003594": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e003597": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e003642": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003648": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "ticket"
+ },
+ "e003654": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e003666": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e003669": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "ticket"
+ },
+ "e003680": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003684": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e003687": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e003696": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "chat"
+ },
+ "e003704": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "social"
+ },
+ "e003709": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e003714": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e003732": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003742": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e003756": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003769": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e003783": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e003799": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003808": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003843": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e003877": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "escalation"
+  ],
+  "source": "app_review"
+ },
+ "e003903": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e003912": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003919": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e003926": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e003929": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003937": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e003953": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e003959": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "survey"
+ },
+ "e003961": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e003994": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e004003": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e004005": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e004016": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e004018": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e004039": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e004048": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e004051": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e004058": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e004062": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "escalation"
+  ],
+  "source": "social"
+ },
+ "e004112": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e004113": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e004116": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e004129": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e004153": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e004187": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e004200": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "escalation"
+  ],
+  "source": "chat"
+ },
+ "e004203": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e004215": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e004228": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e004242": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "ticket"
+ },
+ "e004254": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "chat"
+ },
+ "e004277": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e004287": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e004316": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e004323": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e004327": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e004347": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e004357": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e004368": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "ticket"
+ },
+ "e004379": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e004386": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e004388": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e004402": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "app_review"
+ },
+ "e004417": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "ticket"
+ },
+ "e004418": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e004427": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "chat"
+ },
+ "e004433": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e004452": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "ticket"
+ },
+ "e004462": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e004469": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e004479": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e004513": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "survey"
+ },
+ "e004534": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e004551": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e004571": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e004578": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e004596": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e004597": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e004617": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e004642": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e004666": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e004675": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "survey"
+ },
+ "e004684": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e004691": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e004707": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e004718": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e004724": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "survey"
+ },
+ "e004753": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e004780": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation",
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e004801": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e004843": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e004863": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e004866": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e004887": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "app_review"
+ },
+ "e004926": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "chat"
+ },
+ "e004939": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e004947": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e004954": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e004955": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "survey"
+ },
+ "e004957": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e004963": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e004968": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e004976": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "survey"
+ },
+ "e004986": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e004990": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e004996": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e005001": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e005007": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "ticket"
+ },
+ "e005036": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e005040": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "app_review"
+ },
+ "e005051": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e005054": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e005100": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e005106": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e005144": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e005151": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e005153": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "escalation"
+  ],
+  "source": "app_review"
+ },
+ "e005170": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e005185": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e005219": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e005226": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e005241": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e005242": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e005246": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e005264": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e005276": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e005277": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "ticket"
+ },
+ "e005296": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e005312": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "ticket"
+ },
+ "e005328": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "survey"
+ },
+ "e005343": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e005391": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "app_review"
+ },
+ "e005392": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e005408": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "ticket"
+ },
+ "e005423": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e005448": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e005455": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "social"
+ },
+ "e005457": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e005462": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e005499": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e005500": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "escalation"
+  ],
+  "source": "social"
+ },
+ "e005502": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e005505": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e005507": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "survey"
+ },
+ "e005549": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e005579": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e005582": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e005589": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e005594": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "survey"
+ },
+ "e005603": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e005618": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "survey"
+ },
+ "e005645": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e005647": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e005654": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e005658": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e005667": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e005676": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "survey"
+ },
+ "e005679": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "chat"
+ },
+ "e005692": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e005701": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "chat"
+ },
+ "e005743": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e005754": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e005760": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e005776": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e005783": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e005784": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e005798": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e005817": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e005824": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e005836": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e005858": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e005861": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e005877": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e005879": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e005889": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e005894": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e005910": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e005927": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e005932": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "escalation"
+  ],
+  "source": "app_review"
+ },
+ "e005969": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e005982": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e006008": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e006025": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "chat"
+ },
+ "e006027": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e006035": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e006050": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e006056": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e006063": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e006089": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e006098": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "survey"
+ },
+ "e006101": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e006122": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e006125": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e006137": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e006140": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "social"
+ },
+ "e006144": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e006170": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e006185": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e006206": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e006211": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e006227": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "app_review"
+ },
+ "e006243": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e006266": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e006274": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e006277": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e006281": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e006294": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "app_review"
+ },
+ "e006310": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e006352": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "app_review"
+ },
+ "e006353": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation",
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e006381": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e006393": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e006398": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e006412": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e006435": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e006442": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "ticket"
+ },
+ "e006450": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e006454": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e006484": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "survey"
+ },
+ "e006526": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e006554": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e006561": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e006582": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e006583": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e006584": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e006614": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e006631": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e006634": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e006659": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e006667": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "social"
+ },
+ "e006675": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e006685": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e006687": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e006698": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e006700": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e006705": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e006713": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e006724": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e006729": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e006737": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e006744": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "social"
+ },
+ "e006759": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e006770": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e006790": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e006799": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e006802": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e006807": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e006819": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e006832": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e006840": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e006850": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e006859": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e006884": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "escalation"
+  ],
+  "source": "survey"
+ },
+ "e006894": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "survey"
+ },
+ "e006897": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e006906": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "ticket"
+ },
+ "e006921": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e006939": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e006956": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e006985": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e006995": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "chat"
+ },
+ "e007006": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e007010": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e007024": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e007044": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e007045": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e007084": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e007112": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "social"
+ },
+ "e007131": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "escalation"
+  ],
+  "source": "app_review"
+ },
+ "e007135": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e007138": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e007142": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e007153": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e007159": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e007182": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e007253": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "survey"
+ },
+ "e007283": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e007286": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e007287": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e007346": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e007348": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e007376": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e007383": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e007397": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "survey"
+ },
+ "e007402": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e007403": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "survey"
+ },
+ "e007420": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e007437": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e007438": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e007458": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e007471": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e007473": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e007493": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e007496": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "social"
+ },
+ "e007499": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e007501": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "ticket"
+ },
+ "e007544": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e007560": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e007586": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e007595": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e007610": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e007612": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e007618": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e007624": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e007660": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e007670": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e007678": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e007679": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e007685": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e007695": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e007696": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e007698": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "ticket"
+ },
+ "e007710": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e007717": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "survey"
+ },
+ "e007720": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "social"
+ },
+ "e007746": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e007757": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e007771": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e007810": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e007811": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "chat"
+ },
+ "e007819": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "ticket"
+ },
+ "e007831": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e007835": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e007895": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e007899": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "survey"
+ },
+ "e007902": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e007908": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e007910": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e007916": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e007919": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation",
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e007926": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e007941": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e007958": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e007996": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "chat"
+ },
+ "e008004": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e008027": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e008028": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e008033": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "survey"
+ },
+ "e008040": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e008064": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e008072": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e008113": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e008117": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ },
+ "e008138": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "ticket"
+ },
+ "e008153": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e008188": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e008202": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e008207": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e008211": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e008220": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation",
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e008223": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e008246": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e008253": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e008258": {
+  "sentiment": "negative",
+  "signals": [
+   "escalation"
+  ],
+  "source": "ticket"
+ },
+ "e008272": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e008282": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "app_review"
+ },
+ "e008319": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk"
+  ],
+  "source": "app_review"
+ },
+ "e008349": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "ticket"
+ },
+ "e008352": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "escalation"
+  ],
+  "source": "app_review"
+ },
+ "e008358": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e008362": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "survey"
+ },
+ "e008382": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "app_review"
+ },
+ "e008385": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "chat"
+ },
+ "e008400": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e008405": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "app_review"
+ },
+ "e008407": {
+  "sentiment": "neutral",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e008409": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e008436": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "social"
+ },
+ "e008457": {
+  "sentiment": "negative",
+  "signals": [
+   "churn_risk",
+   "outage_report"
+  ],
+  "source": "chat"
+ },
+ "e008469": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute",
+   "churn_risk"
+  ],
+  "source": "social"
+ },
+ "e008481": {
+  "sentiment": "negative",
+  "signals": [
+   "billing_dispute"
+  ],
+  "source": "app_review"
+ },
+ "e008485": {
+  "sentiment": "neutral",
+  "signals": [],
+  "source": "chat"
+ },
+ "e008489": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "chat"
+ },
+ "e008506": {
+  "sentiment": "positive",
+  "signals": [],
+  "source": "social"
+ },
+ "e008518": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "survey"
+ },
+ "e008564": {
+  "sentiment": "negative",
+  "signals": [
+   "outage_report"
+  ],
+  "source": "ticket"
+ },
+ "e008571": {
+  "sentiment": "negative",
+  "signals": [],
+  "source": "social"
+ }
+}
