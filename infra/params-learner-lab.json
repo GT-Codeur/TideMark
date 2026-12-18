@@ -1,0 +1,8 @@
+[
+  {"ParameterKey": "ProjectName",     "ParameterValue": "tidemark"},
+  {"ParameterKey": "ExistingRoleArn", "ParameterValue": "arn:aws:iam::${ACCOUNT_ID}:role/LabRole"},
+  {"ParameterKey": "ShardCount",      "ParameterValue": "1"},
+  {"ParameterKey": "RetentionHours",  "ParameterValue": "24"},
+  {"ParameterKey": "BatchSize",       "ParameterValue": "100"},
+  {"ParameterKey": "AlertEmail",      "ParameterValue": "nashrahkhan@yahoo.com"}
+]

@@ -1,0 +1,121 @@
+[
+ {
+  "event_id": "e000639",
+  "signal": "outage_report",
+  "kind": "miss",
+  "language": "en",
+  "text": "Good afternoon, About my internet connection"
+ },
+ {
+  "event_id": "e001351",
+  "signal": "churn_risk",
+  "kind": "miss",
+  "language": "en",
+  "text": "To whom it may concern, Question about my monthly bill"
+ },
+ {
+  "event_id": "e001351",
+  "signal": "billing_dispute",
+  "kind": "miss",
+  "language": "en",
+  "text": "To whom it may concern, Question about my monthly bill"
+ },
+ {
+  "event_id": "e001696",
+  "signal": "outage_report",
+  "kind": "miss",
+  "language": "en",
+  "text": "HI, REGARDING THE SERVICE OUTAGE IN MY AREA"
+ },
+ {
+  "event_id": "e002075",
+  "signal": "churn_risk",
+  "kind": "miss",
+  "language": "en",
+  "text": "Hi, Regarding my invoice and payment"
+ },
+ {
+  "event_id": "e002075",
+  "signal": "billing_dispute",
+  "kind": "miss",
+  "language": "en",
+  "text": "Hi, Regarding my invoice and payment"
+ },
+ {
+  "event_id": "e002664",
+  "signal": "outage_report",
+  "kind": "miss",
+  "language": "en",
+  "text": "Router and connection problem Sent from my iPhone"
+ },
+ {
+  "event_id": "e004976",
+  "signal": "churn_risk",
+  "kind": "miss",
+  "language": "en",
+  "text": "Re: my account [URL]"
+ },
+ {
+  "event_id": "e004976",
+  "signal": "billing_dispute",
+  "kind": "miss",
+  "language": "en",
+  "text": "Re: my account [URL]"
+ },
+ {
+  "event_id": "e005618",
+  "signal": "churn_risk",
+  "kind": "miss",
+  "language": "fr",
+  "text": "Bonsoir, Concernant mon paiement et mes frais"
+ },
+ {
+  "event_id": "e005618",
+  "signal": "billing_dispute",
+  "kind": "miss",
+  "language": "fr",
+  "text": "Bonsoir, Concernant mon paiement et mes frais"
+ },
+ {
+  "event_id": "e006894",
+  "signal": "churn_risk",
+  "kind": "miss",
+  "language": "fr",
+  "text": "Concernant mon paiemnet et mes frais"
+ },
+ {
+  "event_id": "e006894",
+  "signal": "billing_dispute",
+  "kind": "miss",
+  "language": "fr",
+  "text": "Concernant mon paiemnet et mes frais"
+ },
+ {
+  "event_id": "e007403",
+  "signal": "escalation",
+  "kind": "miss",
+  "language": "en",
+  "text": "GOOD AFTERNOON, ABOUT MY INTERNET SPEED"
+ },
+ {
+  "event_id": "e007899",
+  "signal": "churn_risk",
+  "kind": "miss",
+  "language": "fr",
+  "text": "Bonsoir, Vitesse de téléchargement et mise en mémoir etampon"
+ },
+ {
+  "event_id": "e008033",
+  "signal": "churn_risk",
+  "kind": "miss",
+  "language": "en",
+  "text": "Hi, About the technician visit"
+ },
+ {
+  "event_id": "e008518",
+  "signal": "outage_report",
+  "kind": "miss",
+  "language": "en",
+  "text": "Re: my account"
+ }
+]

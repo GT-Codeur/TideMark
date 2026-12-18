@@ -1,0 +1,7 @@
+[
+  {"ParameterKey": "ProjectName",    "ParameterValue": "tidemark"},
+  {"ParameterKey": "ShardCount",     "ParameterValue": "1"},
+  {"ParameterKey": "RetentionHours", "ParameterValue": "24"},
+  {"ParameterKey": "BatchSize",      "ParameterValue": "100"},
+  {"ParameterKey": "AlertEmail",     "ParameterValue": "you@example.com"}
+]

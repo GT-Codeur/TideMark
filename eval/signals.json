@@ -1,0 +1,70 @@
+{
+ "rules": {
+  "churn_risk": {
+   "precision": 1.0,
+   "recall": 0.667,
+   "f1": 0.8,
+   "tp": 14,
+   "fp": 0,
+   "fn": 7
+  },
+  "outage_report": {
+   "precision": 1.0,
+   "recall": 0.915,
+   "f1": 0.956,
+   "tp": 43,
+   "fp": 0,
+   "fn": 4
+  },
+  "billing_dispute": {
+   "precision": 1.0,
+   "recall": 0.773,
+   "f1": 0.872,
+   "tp": 17,
+   "fp": 0,
+   "fn": 5
+  },
+  "escalation": {
+   "precision": 1.0,
+   "recall": 0.933,
+   "f1": 0.966,
+   "tp": 14,
+   "fp": 0,
+   "fn": 1
+  }
+ },
+ "logreg_S4": {
+  "churn_risk": {
+   "precision": 0.722,
+   "recall": 0.619,
+   "f1": 0.667,
+   "tp": 13,
+   "fp": 5,
+   "fn": 8
+  },
+  "outage_report": {
+   "precision": 0.978,
+   "recall": 0.936,
+   "f1": 0.957,
+   "tp": 44,
+   "fp": 1,
+   "fn": 3
+  },
+  "billing_dispute": {
+   "precision": 0.69,
+   "recall": 0.909,
+   "f1": 0.784,
+   "tp": 20,
+   "fp": 9,
+   "fn": 2
+  },
+  "escalation": {
+   "precision": 0.348,
+   "recall": 0.533,
+   "f1": 0.421,
+   "tp": 8,
+   "fp": 15,
+   "fn": 7
+  }
+ }
+}

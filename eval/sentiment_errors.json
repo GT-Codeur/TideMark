@@ -1,0 +1,38 @@
+[
+ {
+  "event_id": "e001111",
+  "source": "survey",
+  "language": "fr",
+  "rating": 1,
+  "true": "negative",
+  "predicted": "positive",
+  "text": "Bonjour, Vitesse de téléchargement et mise en mémoire tampon Sent from my iPhone"
+ },
+ {
+  "event_id": "e001426",
+  "source": "survey",
+  "language": "fr",
+  "rating": 4,
+  "true": "negative",
+  "predicted": "positive",
+  "text": "Au sujet de l'application mobile"
+ },
+ {
+  "event_id": "e001472",
+  "source": "social",
+  "language": "fr",
+  "rating": null,
+  "true": "positive",
+  "predicted": "negative",
+  "text": "Concernant mon rendez-vous d'installation. Le technicien était aimable et a terminé en une heure, merci. @SkerrywickCare"
+ },
+ {
+  "event_id": "e003903",
+  "source": "social",
+  "language": "en",
+  "rating": null,
+  "true": "negative",
+  "predicted": "positive",
+  "text": "FibreFlex upgrade bricked my router, stuck on boot. @SkerrywickCare Call me on [PHONE]."
+ }
+]

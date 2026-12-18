@@ -1,0 +1,12 @@
+{
+ "new_vocabulary": 0.03,
+ "quality": 0.1005,
+ "schema": 0.05,
+ "sentiment_shift:region": 0.3922,
+ "sentiment_shift:source": 0.302,
+ "topic_shift": 0.079,
+ "topic_shift:plan": 0.1012,
+ "volume": 0.6143,
+ "volume:region": 1.2569,
+ "_rule": "max(|statistic| on quiet dev hours) x 1.25, floor {'volume': 0.25, 'sentiment_shift': 0.15, 'topic_shift': 0.03, 'new_vocabulary': 0.03, 'schema': 0.05, 'quality': 0.03}"
+}
