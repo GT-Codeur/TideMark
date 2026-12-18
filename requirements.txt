@@ -1,4 +1,7 @@
 boto3==1.44.21
-botocore==1.44.21
 cfn-lint==1.62.0
+matplotlib==3.11.2
+numpy==2.5.5
 pytest==9.2.0
+scikit-learn==1.10.0
+scipy==1.18.1
