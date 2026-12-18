@@ -1,0 +1,4 @@
+OK  SELECT committed_at, snapshot_id, operation,   (0.00 MB scanned)
+committed_at                 snapshot_id          operation  added  deleted  total
+---------------------------  -------------------  ---------  -----  -------  -----
+2026-12-17 19:10:50.912 UTC  5367622292241257577  replace    7946   8015     8486 

@@ -1,0 +1,4 @@
+OK  SELECT (SELECT count(*) FROM tidemark.feedback_events WHERE customer_key = 'c_26   (0.02 MB scanned)
+main_rows  late_rows  tombstone
+---------  ---------  ---------
+0          0          1        

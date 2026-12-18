@@ -1,0 +1,4 @@
+13 erased customers
+  raw/          0 records in 0 objects removed
+  errors/       0 records in 0 objects removed
+  staging/      0 records in 0 objects removed

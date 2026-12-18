@@ -1,0 +1,6 @@
+fitted on dev: sentiment on 800 labels, topics on 1985 day 1-7 events -> out/models
+scored 8527 events of data/stream/events_dev.jsonl -> out/results.json
+quality: {"received": 8991, "valid": 8897, "rejected": 94, "duplicates": 257, "distinct_events": 8574, "late": 41, "edited": 53, "erase_requests": 13, "erased": 47}
+  ALERT new_vocabulary                       2026-03-13T11:00:00Z  value 0.2184 > 0.03
+  ALERT sentiment_shift source:app_review    2026-03-21T15:00:00Z  value 0.3433 > 0.302
+2 drift alerts -> out/drift_report.json (+ 9785 metric points)   (9.6 s)

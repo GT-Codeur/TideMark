@@ -1,0 +1,12 @@
+ICEBERG TABLES            athena  expected
+  main_rows                   8486      8486  OK
+  main_distinct_ids           8486      8486  OK
+  late_rows                     41        41  OK
+  erased_customers              13        13  OK
+  erased_rows_left               0         0  OK
+  edited_rows                   53        53  OK
+  text_checksum             870387            
+  scores_rows                 8527      8527  OK
+feedback_events  by day: all days match
+late_events      by day: all days match
+ALL MATCH
