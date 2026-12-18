@@ -1,0 +1,134 @@
+{
+ "setting": "S2",
+ "best_C": 2,
+ "cv_macro_f1": 0.941,
+ "holdout": [
+  {
+   "model": "word-list baseline",
+   "macro_f1": 0.753,
+   "per_class": {
+    "negative": {
+     "precision": 0.947,
+     "recall": 0.726,
+     "f1-score": 0.822,
+     "n": 124
+    },
+    "neutral": {
+     "precision": 0.605,
+     "recall": 0.885,
+     "f1-score": 0.719,
+     "n": 52
+    },
+    "positive": {
+     "precision": 0.655,
+     "recall": 0.792,
+     "f1-score": 0.717,
+     "n": 24
+    }
+   },
+   "by_source": {
+    "app_review": {
+     "n": 46,
+     "macro_f1": 1.0,
+     "accuracy": 1.0
+    },
+    "chat": {
+     "n": 52,
+     "macro_f1": 0.491,
+     "accuracy": 0.5
+    },
+    "social": {
+     "n": 31,
+     "macro_f1": 0.804,
+     "accuracy": 0.806
+    },
+    "survey": {
+     "n": 34,
+     "macro_f1": 0.956,
+     "accuracy": 0.971
+    },
+    "ticket": {
+     "n": 37,
+     "macro_f1": 0.599,
+     "accuracy": 0.676
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 165,
+     "macro_f1": 0.739,
+     "accuracy": 0.758
+    },
+    "fr": {
+     "n": 35,
+     "macro_f1": 0.821,
+     "accuracy": 0.857
+    }
+   }
+  },
+  {
+   "model": "TF-IDF S2 + LogReg",
+   "macro_f1": 0.968,
+   "per_class": {
+    "negative": {
+     "precision": 0.992,
+     "recall": 0.976,
+     "f1-score": 0.984,
+     "n": 124
+    },
+    "neutral": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "n": 52
+    },
+    "positive": {
+     "precision": 0.885,
+     "recall": 0.958,
+     "f1-score": 0.92,
+     "n": 24
+    }
+   },
+   "by_source": {
+    "app_review": {
+     "n": 46,
+     "macro_f1": 1.0,
+     "accuracy": 1.0
+    },
+    "chat": {
+     "n": 52,
+     "macro_f1": 1.0,
+     "accuracy": 1.0
+    },
+    "social": {
+     "n": 31,
+     "macro_f1": 0.898,
+     "accuracy": 0.935
+    },
+    "survey": {
+     "n": 34,
+     "macro_f1": 0.92,
+     "accuracy": 0.941
+    },
+    "ticket": {
+     "n": 37,
+     "macro_f1": 1.0,
+     "accuracy": 1.0
+    }
+   },
+   "by_language": {
+    "en": {
+     "n": 165,
+     "macro_f1": 0.991,
+     "accuracy": 0.994
+    },
+    "fr": {
+     "n": 35,
+     "macro_f1": 0.837,
+     "accuracy": 0.914
+    }
+   }
+  }
+ ],
+ "parity": "200/200"
+}

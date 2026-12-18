@@ -1,0 +1,476 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  TideMark (CCGC 5506 Project 2, Group B) - streaming customer-feedback pipeline.
+  Ingestion (Kinesis, Lambda consumer, dead-letter queue), landing zones in S3, Iceberg
+  lakehouse in Athena with a Step Functions micro-batch and maintenance workflows,
+  alerts and alarms.
+
+Parameters:
+  ProjectName:
+    Type: String
+    Default: tidemark
+    AllowedPattern: "[a-z][a-z0-9]{2,20}"
+    Description: Prefix for every resource name (lower case letters and digits only, it is also the Glue database name)
+  ExistingRoleArn:
+    Type: String
+    Default: ""
+    Description: Learner Lab - the LabRole ARN. Personal account - leave empty and the template creates its own role.
+  ArtifactBucket:
+    Type: String
+    Description: Bucket that holds the zipped Lambda code (created by scripts/package.sh)
+  ConsumerCodeKey:
+    Type: String
+    Description: S3 key of the consumer zip inside ArtifactBucket (written by scripts/package.sh)
+  ShardCount:
+    Type: Number
+    Default: 1
+    MinValue: 1
+    MaxValue: 4
+    Description: Kinesis shards. Lambda concurrency = shards x parallelization factor (Learner Lab limit is 10).
+  RetentionHours:
+    Type: Number
+    Default: 24
+    MinValue: 24
+    MaxValue: 168
+    Description: How long Kinesis keeps records (hours)
+  BatchSize:
+    Type: Number
+    Default: 100
+    MinValue: 10
+    MaxValue: 1000
+    Description: Records per Lambda invocation
+  IteratorAgeLimitMs:
+    Type: Number
+    Default: 60000
+    Description: Alarm when the consumer is more than this many milliseconds behind the stream
+  AlertEmail:
+    Type: String
+    Default: ""
+    Description: E-mail address for alerts (leave empty for no subscription)
+  AthenaScanLimitBytes:
+    Type: Number
+    Default: 1073741824
+    MinValue: 10485760
+    Description: Maximum bytes one Athena query may scan (cost control)
+  ScheduleState:
+    Type: String
+    Default: DISABLED
+    AllowedValues: [ENABLED, DISABLED]
+    Description: State of the micro-batch and maintenance schedules (disabled by default, R5)
+  MicrobatchRate:
+    Type: String
+    Default: rate(10 minutes)
+    Description: How often the micro-batch runs when the schedule is enabled
+  RawRetentionDays:
+    Type: Number
+    Default: 30
+    MinValue: 1
+    Description: Days before raw/ objects (original text, personal data) are deleted automatically
+
+Conditions:
+  CreateRoles: !Equals [!Ref ExistingRoleArn, ""]
+  HasAlertEmail: !Not [!Equals [!Ref AlertEmail, ""]]
+
+Resources:
+  # ---------- Storage: one bucket, several zones (prefixes) ----------
+  DataBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Sub "${ProjectName}-data-${AWS::AccountId}-${AWS::Region}"
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      LifecycleConfiguration:
+        Rules:
+          - Id: expire-athena-results
+            Prefix: athena-results/
+            Status: Enabled
+            ExpirationInDays: 7
+          - Id: expire-raw
+            Prefix: raw/
+            Status: Enabled
+            ExpirationInDays: !Ref RawRetentionDays
+          - Id: expire-errors
+            Prefix: errors/
+            Status: Enabled
+            ExpirationInDays: !Ref RawRetentionDays
+          - Id: expire-staging
+            Prefix: staging/
+            Status: Enabled
+            ExpirationInDays: 7
+
+  # ---------- Streaming ----------
+  EventStream:
+    Type: AWS::Kinesis::Stream
+    Properties:
+      Name: !Sub "${ProjectName}-events"
+      ShardCount: !Ref ShardCount
+      RetentionPeriodHours: !Ref RetentionHours
+      StreamModeDetails:
+        StreamMode: PROVISIONED
+
+  DeadLetterQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: !Sub "${ProjectName}-dlq"
+      MessageRetentionPeriod: 1209600
+      SqsManagedSseEnabled: true
+
+  # ---------- Consumer ----------
+  ConsumerRole:
+    Type: AWS::IAM::Role
+    Condition: CreateRoles
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - !Sub "arn:${AWS::Partition}:iam::aws:policy/service-role/AWSLambdaKinesisExecutionRole"
+      Policies:
+        - PolicyName: consumer-least-privilege
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: s3:PutObject
+                Resource: !Sub "${DataBucket.Arn}/*"
+              - Effect: Allow
+                Action:
+                  - sqs:SendMessage
+                  - sqs:GetQueueAttributes
+                Resource: !GetAtt DeadLetterQueue.Arn
+
+  ConsumerLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub "/aws/lambda/${ProjectName}-consumer"
+      RetentionInDays: 7
+
+  ConsumerFunction:
+    Type: AWS::Lambda::Function
+    DependsOn: ConsumerLogGroup
+    Properties:
+      FunctionName: !Sub "${ProjectName}-consumer"
+      Runtime: python3.12
+      Handler: handler.handler
+      Code:
+        S3Bucket: !Ref ArtifactBucket
+        S3Key: !Ref ConsumerCodeKey
+      Role: !If [CreateRoles, !GetAtt ConsumerRole.Arn, !Ref ExistingRoleArn]
+      Timeout: 60
+      MemorySize: 256
+      Environment:
+        Variables:
+          BUCKET: !Ref DataBucket
+          DLQ_URL: !Ref DeadLetterQueue
+
+  ConsumerMapping:
+    Type: AWS::Lambda::EventSourceMapping
+    Properties:
+      EventSourceArn: !GetAtt EventStream.Arn
+      FunctionName: !Ref ConsumerFunction
+      StartingPosition: TRIM_HORIZON
+      BatchSize: !Ref BatchSize
+      MaximumBatchingWindowInSeconds: 5
+      ParallelizationFactor: 1
+      BisectBatchOnFunctionError: true
+      MaximumRetryAttempts: 3
+      MaximumRecordAgeInSeconds: 3600
+      FunctionResponseTypes:
+        - ReportBatchItemFailures
+      DestinationConfig:
+        OnFailure:
+          Destination: !GetAtt DeadLetterQueue.Arn
+
+  # ---------- Lakehouse: micro-batch and maintenance ----------
+  AutomationRole:
+    Type: AWS::IAM::Role
+    Condition: CreateRoles
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: [lambda.amazonaws.com, states.amazonaws.com, events.amazonaws.com]
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - !Sub "arn:${AWS::Partition}:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
+      Policies:
+        - PolicyName: lakehouse
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: [athena:StartQueryExecution, athena:GetQueryExecution, athena:GetQueryResults,
+                         athena:StopQueryExecution, athena:GetWorkGroup]
+                Resource: !Sub "arn:${AWS::Partition}:athena:${AWS::Region}:${AWS::AccountId}:workgroup/${AthenaWorkGroup}"
+              - Effect: Allow
+                Action: [glue:GetDatabase, glue:GetTable, glue:GetTables, glue:GetPartition, glue:GetPartitions,
+                         glue:UpdateTable, glue:CreateTable, glue:BatchGetPartition]
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:glue:${AWS::Region}:${AWS::AccountId}:catalog"
+                  - !Sub "arn:${AWS::Partition}:glue:${AWS::Region}:${AWS::AccountId}:database/${GlueDatabase}"
+                  - !Sub "arn:${AWS::Partition}:glue:${AWS::Region}:${AWS::AccountId}:table/${GlueDatabase}/*"
+              - Effect: Allow
+                Action: [s3:GetObject, s3:PutObject, s3:DeleteObject, s3:ListBucket, s3:GetBucketLocation]
+                Resource: [!GetAtt DataBucket.Arn, !Sub "${DataBucket.Arn}/*"]
+              - Effect: Allow
+                Action: cloudwatch:PutMetricData
+                Resource: "*"
+              - Effect: Allow
+                Action: lambda:InvokeFunction
+                Resource: !Sub "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:${ProjectName}-microbatch"
+              - Effect: Allow
+                Action: states:StartExecution
+                Resource: !Sub "arn:${AWS::Partition}:states:${AWS::Region}:${AWS::AccountId}:stateMachine:${ProjectName}-*"
+
+  MicrobatchLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub "/aws/lambda/${ProjectName}-microbatch"
+      RetentionInDays: 7
+
+  MicrobatchFunction:
+    Type: AWS::Lambda::Function
+    DependsOn: MicrobatchLogGroup
+    Properties:
+      FunctionName: !Sub "${ProjectName}-microbatch"
+      Runtime: python3.12
+      Handler: microbatch.handler
+      Code:
+        S3Bucket: !Ref ArtifactBucket
+        S3Key: !Ref ConsumerCodeKey
+      Role: !If [CreateRoles, !GetAtt AutomationRole.Arn, !Ref ExistingRoleArn]
+      Timeout: 900
+      MemorySize: 256
+      Environment:
+        Variables:
+          DATABASE: !Ref GlueDatabase
+          BUCKET: !Ref DataBucket
+          WORKGROUP: !Ref AthenaWorkGroup
+
+  MicrobatchStateMachine:
+    Type: AWS::StepFunctions::StateMachine
+    Properties:
+      StateMachineName: !Sub "${ProjectName}-microbatch"
+      RoleArn: !If [CreateRoles, !GetAtt AutomationRole.Arn, !Ref ExistingRoleArn]
+      DefinitionSubstitutions:
+        FunctionArn: !GetAtt MicrobatchFunction.Arn
+      Definition:
+        Comment: staging_events -> Iceberg (erasures, inserts, late events, edits)
+        StartAt: RunMicrobatch
+        States:
+          RunMicrobatch:
+            Type: Task
+            Resource: arn:aws:states:::lambda:invoke
+            Parameters:
+              FunctionName: ${FunctionArn}
+              Payload.$: $
+            OutputPath: $.Payload
+            Retry:
+              - ErrorEquals: [Lambda.TooManyRequestsException, Lambda.ServiceException]
+                IntervalSeconds: 30
+                MaxAttempts: 3
+                BackoffRate: 2
+            End: true
+
+  MaintenanceStateMachine:
+    Type: AWS::StepFunctions::StateMachine
+    Properties:
+      StateMachineName: !Sub "${ProjectName}-maintenance"
+      RoleArn: !If [CreateRoles, !GetAtt AutomationRole.Arn, !Ref ExistingRoleArn]
+      DefinitionSubstitutions:
+        Database: !Ref GlueDatabase
+        WorkGroup: !Ref AthenaWorkGroup
+      Definition:
+        Comment: OPTIMIZE then VACUUM every Iceberg table (R5)
+        StartAt: ListTables
+        States:
+          ListTables:
+            Type: Pass
+            Result:
+              tables: [feedback_events, late_events, erased_customers, scores]
+            Next: EachTable
+          EachTable:
+            Type: Map
+            ItemsPath: $.tables
+            ItemSelector:
+              table.$: $$.Map.Item.Value
+            MaxConcurrency: 1
+            ItemProcessor:
+              ProcessorConfig:
+                Mode: INLINE
+              StartAt: Optimize
+              States:
+                Optimize:
+                  Type: Task
+                  Resource: arn:aws:states:::athena:startQueryExecution.sync
+                  Parameters:
+                    QueryString.$: "States.Format('OPTIMIZE ${Database}.{} REWRITE DATA USING BIN_PACK', $.table)"
+                    WorkGroup: ${WorkGroup}
+                  ResultSelector:
+                    state.$: $.QueryExecution.Status.State
+                  ResultPath: $.optimize
+                  Next: Vacuum
+                Vacuum:
+                  Type: Task
+                  Resource: arn:aws:states:::athena:startQueryExecution.sync
+                  Parameters:
+                    QueryString.$: "States.Format('VACUUM ${Database}.{}', $.table)"
+                    WorkGroup: ${WorkGroup}
+                  ResultSelector:
+                    state.$: $.QueryExecution.Status.State
+                  ResultPath: $.vacuum
+                  End: true
+            End: true
+
+  MicrobatchSchedule:
+    Type: AWS::Events::Rule
+    Properties:
+      Name: !Sub "${ProjectName}-microbatch-schedule"
+      Description: Runs the micro-batch regularly (disabled by default)
+      ScheduleExpression: !Ref MicrobatchRate
+      State: !Ref ScheduleState
+      Targets:
+        - Id: microbatch
+          Arn: !Ref MicrobatchStateMachine
+          RoleArn: !If [CreateRoles, !GetAtt AutomationRole.Arn, !Ref ExistingRoleArn]
+
+  MaintenanceSchedule:
+    Type: AWS::Events::Rule
+    Properties:
+      Name: !Sub "${ProjectName}-maintenance-schedule"
+      Description: Runs OPTIMIZE and VACUUM daily (disabled by default)
+      ScheduleExpression: rate(1 day)
+      State: !Ref ScheduleState
+      Targets:
+        - Id: maintenance
+          Arn: !Ref MaintenanceStateMachine
+          RoleArn: !If [CreateRoles, !GetAtt AutomationRole.Arn, !Ref ExistingRoleArn]
+
+  # ---------- Alerts and monitoring ----------
+  AlertTopic:
+    Type: AWS::SNS::Topic
+    Properties:
+      TopicName: !Sub "${ProjectName}-alerts"
+
+  AlertSubscription:
+    Type: AWS::SNS::Subscription
+    Condition: HasAlertEmail
+    Properties:
+      TopicArn: !Ref AlertTopic
+      Protocol: email
+      Endpoint: !Ref AlertEmail
+
+  IteratorAgeAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: !Sub "${ProjectName}-iterator-age"
+      AlarmDescription: The consumer is falling behind the stream
+      Namespace: AWS/Lambda
+      MetricName: IteratorAge
+      Dimensions:
+        - Name: FunctionName
+          Value: !Ref ConsumerFunction
+      Statistic: Maximum
+      Period: 60
+      EvaluationPeriods: 3
+      Threshold: !Ref IteratorAgeLimitMs
+      ComparisonOperator: GreaterThanThreshold
+      TreatMissingData: notBreaching
+      AlarmActions:
+        - !Ref AlertTopic
+
+  DeadLetterDepthAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: !Sub "${ProjectName}-dlq-depth"
+      AlarmDescription: Records are waiting in the dead-letter queue
+      Namespace: AWS/SQS
+      MetricName: ApproximateNumberOfMessagesVisible
+      Dimensions:
+        - Name: QueueName
+          Value: !GetAtt DeadLetterQueue.QueueName
+      Statistic: Maximum
+      Period: 300
+      EvaluationPeriods: 1
+      Threshold: 0
+      ComparisonOperator: GreaterThanThreshold
+      TreatMissingData: notBreaching
+      AlarmActions:
+        - !Ref AlertTopic
+
+  MonitoringDashboard:
+    Type: AWS::CloudWatch::Dashboard
+    Properties:
+      DashboardName: !Sub "${ProjectName}-pipeline"
+      DashboardBody: !Sub |
+        {"widgets": [
+          {"type": "metric", "x": 0, "y": 0, "width": 12, "height": 6, "properties": {
+            "title": "Lag: consumer iterator age (ms)", "region": "${AWS::Region}", "stat": "Maximum", "period": 60,
+            "metrics": [["AWS/Lambda", "IteratorAge", "FunctionName", "${ConsumerFunction}"]]}},
+          {"type": "metric", "x": 12, "y": 0, "width": 12, "height": 6, "properties": {
+            "title": "Dead-letter queue depth", "region": "${AWS::Region}", "stat": "Maximum", "period": 60,
+            "metrics": [["AWS/SQS", "ApproximateNumberOfMessagesVisible", "QueueName", "${DeadLetterQueue.QueueName}"]]}},
+          {"type": "metric", "x": 0, "y": 6, "width": 12, "height": 6, "properties": {
+            "title": "Events per minute (received / valid / rejected)", "region": "${AWS::Region}", "stat": "Sum", "period": 60,
+            "metrics": [["TideMark", "Received", "Function", "consumer"], [".", "Valid", ".", "."], [".", "Rejected", ".", "."]]}},
+          {"type": "metric", "x": 12, "y": 6, "width": 12, "height": 6, "properties": {
+            "title": "Event-to-queryable latency (s)", "region": "${AWS::Region}", "stat": "Maximum", "period": 300,
+            "metrics": [["TideMark", "EventToQueryableSeconds", "Function", "microbatch"]]}}
+        ]}
+
+  # ---------- Catalog and query engine (used from Day 3) ----------
+  GlueDatabase:
+    Type: AWS::Glue::Database
+    Properties:
+      CatalogId: !Ref AWS::AccountId
+      DatabaseInput:
+        Name: !Ref ProjectName
+        Description: TideMark lakehouse tables
+
+  AthenaWorkGroup:
+    Type: AWS::Athena::WorkGroup
+    Properties:
+      Name: !Sub "${ProjectName}-wg"
+      RecursiveDeleteOption: true
+      WorkGroupConfiguration:
+        EnforceWorkGroupConfiguration: true
+        BytesScannedCutoffPerQuery: !Ref AthenaScanLimitBytes
+        EngineVersion:
+          SelectedEngineVersion: Athena engine version 3
+        ResultConfiguration:
+          OutputLocation: !Sub "s3://${DataBucket}/athena-results/"
+
+Outputs:
+  StreamName:
+    Value: !Ref EventStream
+  DataBucketName:
+    Value: !Ref DataBucket
+  DeadLetterQueueUrl:
+    Value: !Ref DeadLetterQueue
+  ConsumerFunctionName:
+    Value: !Ref ConsumerFunction
+  AlertTopicArn:
+    Value: !Ref AlertTopic
+  GlueDatabaseName:
+    Value: !Ref GlueDatabase
+  AthenaWorkGroupName:
+    Value: !Ref AthenaWorkGroup
+  MicrobatchStateMachineArn:
+    Value: !Ref MicrobatchStateMachine
+  MaintenanceStateMachineArn:
+    Value: !Ref MaintenanceStateMachine
+  DashboardName:
+    Value: !Ref MonitoringDashboard

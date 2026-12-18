@@ -1,0 +1,175 @@
+{
+ "protocol": "5-fold stratified CV on the 600 training labels (seed 42); NMF K=8 on 1985 day 1-7 events",
+ "results": [
+  {
+   "setting": "S1",
+   "description": "lower-case word unigrams",
+   "sentiment_macro_f1_mean": 0.901,
+   "sentiment_macro_f1_std": 0.039,
+   "topic_npmi": 0.318,
+   "language_separation": 0.278,
+   "example_topics": [
+    [
+     "plan",
+     "on",
+     "speed",
+     "price",
+     "for",
+     "what"
+    ],
+    [
+     "de",
+     "mon",
+     "le",
+     "au",
+     "sujet",
+     "est"
+    ],
+    [
+     "app",
+     "way",
+     "there",
+     "usage",
+     "see",
+     "page"
+    ]
+   ]
+  },
+  {
+   "setting": "S2",
+   "description": "normalised words 1-2-grams",
+   "sentiment_macro_f1_mean": 0.9,
+   "sentiment_macro_f1_std": 0.02,
+   "topic_npmi": 0.597,
+   "language_separation": 0.108,
+   "example_topics": [
+    [
+     "internet",
+     "again",
+     "connection",
+     "service",
+     "down",
+     "router"
+    ],
+    [
+     "app",
+     "way",
+     "way see",
+     "see",
+     "app ?",
+     "see invoice"
+    ],
+    [
+     "speed",
+     "upload",
+     "upload speed",
+     "calls",
+     "video calls",
+     "video"
+    ]
+   ]
+  },
+  {
+   "setting": "S3",
+   "description": "normalised + bilingual map",
+   "sentiment_macro_f1_mean": 0.895,
+   "sentiment_macro_f1_std": 0.021,
+   "topic_npmi": 0.616,
+   "language_separation": 0.113,
+   "example_topics": [
+    [
+     "speed",
+     "upload",
+     "upload speed",
+     "calls",
+     "freeze",
+     "terrible video"
+    ],
+    [
+     "app",
+     "way",
+     "see",
+     "way see",
+     "app ?",
+     "see invoice"
+    ],
+    [
+     "internet",
+     "connection",
+     "again",
+     "service",
+     "router",
+     "internet connection"
+    ]
+   ]
+  },
+  {
+   "setting": "S4",
+   "description": "character 3-5-grams",
+   "sentiment_macro_f1_mean": 0.884,
+   "sentiment_macro_f1_std": 0.042,
+   "topic_npmi": 0.846,
+   "language_separation": 0.246,
+   "example_topics": [
+    [
+     "ter",
+     " inte",
+     " int",
+     "rnet",
+     "rne",
+     "terne"
+    ],
+    [
+     " mon",
+     "mon",
+     "month",
+     "nth",
+     " mont",
+     "onth"
+    ],
+    [
+     "nstal",
+     "insta",
+     "inst",
+     "stal",
+     "tall",
+     "stall"
+    ]
+   ]
+  },
+  {
+   "setting": "S5",
+   "description": "S3 words + S4 characters",
+   "sentiment_macro_f1_mean": 0.9,
+   "sentiment_macro_f1_std": 0.041,
+   "topic_npmi": 0.842,
+   "language_separation": 0.09,
+   "example_topics": [
+    [
+     "again",
+     "rne",
+     "rnet",
+     " int",
+     " inte",
+     "erne"
+    ],
+    [
+     "bill",
+     "month",
+     " bill",
+     " bil",
+     " bi",
+     "ill"
+    ],
+    [
+     "nstal",
+     "insta",
+     "inst",
+     "stal",
+     "tall",
+     "stall"
+    ]
+   ]
+  }
+ ]
+}
