@@ -28,6 +28,7 @@ def get_text(record):
 
 
 def _is_int(value):
+    # bool is a subclass of int in Python: True == 1, so exclude it explicitly
     return isinstance(value, int) and not isinstance(value, bool)
 
 

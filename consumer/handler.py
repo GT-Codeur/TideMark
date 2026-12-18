@@ -1,7 +1,8 @@
-"""TideMark Kinesis consumer (Day 2: ingestion layer).
+"""TideMark Kinesis consumer.
 
 For each batch: 1) write every record unchanged to raw/  2) validate each record
-3) rejected -> errors/ + dead-letter queue  4) valid -> staging/  5) metrics.
+3) rejected -> errors/ + dead-letter queue  4) valid -> cleaned (text_clean without
+personal data, language, lateness) -> staging/  5) metrics.
 Returns a partial batch response so that only records that hit an unexpected
 error are retried.
 """
@@ -12,6 +13,7 @@ import time
 
 import boto3
 
+from tidemark_core.process import process_event
 from tidemark_core.validate import validate
 
 S3 = boto3.client("s3")
@@ -79,7 +81,8 @@ def handler(event, context):
         try:
             ok, result = validate(data)
             if ok:
-                valid.append({**result, "kinesis_seq": seq, "kinesis_shard": shard, "arrival_time": arrival})
+                valid.append({**process_event(result), "kinesis_seq": seq, "kinesis_shard": shard,
+                              "arrival_time": arrival})
             else:
                 rejected.append({"kinesis_seq": seq, "kinesis_shard": shard, "arrival_time": arrival,
                                  "reason": result, "data": data})
@@ -92,7 +95,7 @@ def handler(event, context):
     if rejected:
         _send_to_dlq(rejected)
 
-    # 3) valid records wait in staging for Day 3 (processing) and Day 4 (Iceberg)
+    # 3) cleaned records wait in staging for the Iceberg micro-batch (Day 4)
     _write("staging", date, shard, first_seq, last_seq, valid)
 
     _emit_metrics(len(records), len(valid), len(rejected))
