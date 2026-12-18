@@ -1,0 +1,5 @@
+OK  SELECT 'feedback_events' AS table_name, count(*) AS data_files,   (0.17 MB scanned)
+table_name       data_files  total_kb  avg_kb
+---------------  ----------  --------  ------
+late_events      22          64.8      2.9   
+feedback_events  59          547.0     9.3   

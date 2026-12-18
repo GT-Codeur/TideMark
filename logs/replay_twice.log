@@ -1,0 +1,5 @@
+  2000 / 8991 records
+  4000 / 8991 records
+  6000 / 8991 records
+  8000 / 8991 records
+{"records": 8991, "poison": 0, "sent": 8991, "retried": 0, "failed": 0, "seconds": 44.96, "records_per_second": 200.0}

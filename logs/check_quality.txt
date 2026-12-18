@@ -1,0 +1,13 @@
+QUALITY REPORT          athena  dev_checks
+  received                8991       8991  OK
+  rejected                  94         94  OK
+  valid                   8897       8897  OK
+  duplicates               257        257  OK
+  distinct_events         8574       8574  OK
+  edited                    53         53  OK
+  erase_requests            13         13  OK
+  erased                    47         47  OK
+  late                      41         41  OK
+DAILY COUNTS: 30/30 days match
+LATE BY DAY:  all match
+ALL MATCH

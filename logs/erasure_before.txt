@@ -1,0 +1,11 @@
+OK  SELECT (SELECT count(*) FROM tidemark.feedback_events WHERE customer_key = 'c_26   (0.02 MB scanned)
+main_rows  late_rows  tombstone
+---------  ---------  ---------
+0          0          1        
+OK  SELECT event_id, event_time, text_clean   (0.04 MB scanned)
+event_id  event_time                  text_clean                                                                                                                         
+--------  --------------------------  -----------------------------------------------------------------------------------------------------------------------------------
+e001888   2026-03-07 16:40:10.000000  Bonjour, Concernant l'application et ma connexion. L'application plante chaque fois que j'ouvre la page de consommation.           
+e003638   2026-03-13 19:24:54.000000  Bonsoir, Problème de routeur et de connexion. Internet est encore en panne, troisième fois cette semaine.                          
+e002351   2026-03-09 12:07:52.000000  Re: service issue. Hey team, Router and connection problem. The router shows a red light, what does that mean? Reach me at [PHONE].
+e000878   2026-03-03 21:50:28.000000  Re: my account. My internet service again. WiFi disconnects every twentym inutes, impossible to work from home.                    

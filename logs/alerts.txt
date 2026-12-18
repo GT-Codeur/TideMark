@@ -1,0 +1,5 @@
+OK  SELECT run_label, kind, dimension, CAST(detected_at AS varchar) AS detected_at,    (0.00 MB scanned)
+run_label  kind             dimension          detected_at                 value   threshold  evidence                                                             
+---------  ---------------  -----------------  --------------------------  ------  ---------  ---------------------------------------------------------------------
+dev        new_vocabulary                      2026-03-13 11:00:00.000000  0.2184  0.03       {"top_terms": ["skymesh", "fibreflex", "flex", "confusing", "setup"]}
+dev        sentiment_shift  source:app_review  2026-03-21 15:00:00.000000  0.3433  0.302      {"ref_negative_share": 0.621, "cur_negative_share": 0.964, "n": 28}  

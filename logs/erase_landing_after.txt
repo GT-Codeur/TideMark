@@ -1,0 +1,5 @@
+13 erased customers
+  raw/          0 records in 0 objects would be removed
+  errors/       0 records in 0 objects would be removed
+  staging/      0 records in 0 objects would be removed
+dry run: nothing changed. Add --apply to rewrite the objects.
