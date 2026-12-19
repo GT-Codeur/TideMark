@@ -1,0 +1,10 @@
+fitted on dev: sentiment on 800 labels, topics on 1985 day 1-7 events -> out_hidden/models
+scored 2854 events of data/stream/hidden_stream.jsonl -> out_hidden/results.json
+quality: {"received": 3002, "valid": 2971, "rejected": 31, "duplicates": 83, "distinct_events": 2862, "late": 9, "edited": 22, "erase_requests": 4, "erased": 8}
+  ALERT topic_shift     plan:fibre500        2026-04-02T16:00:00Z  value 0.1252 > 0.1012
+  ALERT new_vocabulary                       2026-04-04T09:00:00Z  value 0.0811 > 0.03
+  ALERT topic_shift     plan:fibre500        2026-04-04T20:00:00Z  value 0.2378 > 0.1012
+  ALERT new_vocabulary                       2026-04-06T12:00:00Z  value 0.2577 > 0.03
+  ALERT sentiment_shift source:app_review    2026-04-06T14:00:00Z  value -0.321 > 0.302
+  ALERT volume                               2026-04-06T21:00:00Z  value 0.647 > 0.6143
+6 drift alerts -> out_hidden/drift_report.json (+ 3501 metric points)   (10.0 s)

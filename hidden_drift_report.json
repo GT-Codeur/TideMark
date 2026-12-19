@@ -1,0 +1,95 @@
+{
+ "alerts": [
+  {
+   "kind": "topic_shift",
+   "detected_at": "2026-04-02T16:00:00Z",
+   "value": 0.1252,
+   "threshold": 0.1012,
+   "evidence": {
+    "rising_topic": 0,
+    "n": 47
+   },
+   "dimension": "plan:fibre500"
+  },
+  {
+   "kind": "new_vocabulary",
+   "detected_at": "2026-04-04T09:00:00Z",
+   "value": 0.0811,
+   "threshold": 0.03,
+   "evidence": {
+    "top_terms": [
+     "amount",
+     "told"
+    ]
+   }
+  },
+  {
+   "kind": "topic_shift",
+   "detected_at": "2026-04-04T20:00:00Z",
+   "value": 0.2378,
+   "threshold": 0.1012,
+   "evidence": {
+    "rising_topic": 1,
+    "n": 40
+   },
+   "dimension": "plan:fibre500"
+  },
+  {
+   "kind": "new_vocabulary",
+   "detected_at": "2026-04-06T12:00:00Z",
+   "value": 0.2577,
+   "threshold": 0.03,
+   "evidence": {
+    "top_terms": [
+     "click",
+     "followers",
+     "likes",
+     "cheap",
+     "limited"
+    ]
+   }
+  },
+  {
+   "kind": "sentiment_shift",
+   "detected_at": "2026-04-06T14:00:00Z",
+   "value": -0.321,
+   "threshold": 0.302,
+   "evidence": {
+    "ref_negative_share": 0.621,
+    "cur_negative_share": 0.3,
+    "n": 60
+   },
+   "dimension": "source:app_review"
+  },
+  {
+   "kind": "volume",
+   "detected_at": "2026-04-06T21:00:00Z",
+   "value": 0.647,
+   "threshold": 0.6143,
+   "evidence": {
+    "current": 440,
+    "expected": 228
+   }
+  }
+ ],
+ "settings": {
+  "window_hours": 12,
+  "step_hours": 1,
+  "consecutive": 2,
+  "rearm": 0.7,
+  "cooldown_hours": 24,
+  "reference": "dev days 1-7",
+  "thresholds": {
+   "new_vocabulary": 0.03,
+   "quality": 0.1005,
+   "schema": 0.05,
+   "sentiment_shift:region": 0.3922,
+   "sentiment_shift:source": 0.302,
+   "topic_shift": 0.079,
+   "topic_shift:plan": 0.1012,
+   "volume": 0.6143,
+   "volume:region": 1.2569,
+   "_rule": "max(|statistic| on quiet dev hours) x 1.25, floor {'volume': 0.25, 'sentiment_shift': 0.15, 'topic_shift': 0.03, 'new_vocabulary': 0.03, 'schema': 0.05, 'quality': 0.03}"
+  }
+ }
+}
